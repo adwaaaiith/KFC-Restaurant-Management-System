@@ -1,0 +1,3 @@
+order_id,date_time,items,payment_method,total
+1001,17-12-2026 11:59:23,Classic Zinger Burger x 2 | Regular Fries x 1 | Pepsi x 2,UPI,635
+1002,17-12-2026 12:15:06,Tandoori Zinger Burger x 2 | Chicken Popcorn x 3 | Pepsi x 2,Cash,1113

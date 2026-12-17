@@ -1,0 +1,16 @@
+item_id,item_name,category,price
+101,Classic Zinger Burger,Burger,199
+102,Tandoori Zinger Burger,Burger,219
+103,Veg Zinger Burger,Burger,179
+201,4 Pc Hot and Crispy,Chicken,499
+202,6 Pc Chicken Strips,Chicken,299
+203,10 Pc Hot Wings,Chicken,349
+301,Chicken Rice Bowl,Rice,199
+302,Veg Rice Bowl,Rice,149
+303,Chicken Biryani Bucket,Rice,229
+401,Regular Fries,Sides,99
+402,Chicken Popcorn,Sides,179
+403,Mayonnaise Dip,Sides,29
+501,Pepsi,Beverage,69
+502,7UP,Beverage,69
+503,Water Bottle,Beverage,20
